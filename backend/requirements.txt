@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+sqlalchemy
+langchain
+langchain-community
+langchain-core
+ollama
+faiss-cpu
+pytest
+pytest-asyncio
+httpx
